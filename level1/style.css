@@ -49,11 +49,15 @@ body {
     margin: 35px auto 65px;
 }
 
+.intro p,
+.description p {
+    font-size: 14px;
+    color: #777;
+}
+
 .intro p {
     width: 480px;
-    font-size: 14px;
     line-height: 1.8;
-    color: #777;
 }
 
 .hero img {
@@ -70,9 +74,7 @@ body {
 }
 
 .description p {
-    font-size: 14px;
     line-height: 1.5;
-    color: #777;
 }
 
 .gallery {
