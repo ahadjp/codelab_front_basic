@@ -80,18 +80,13 @@ body {
 
 h2 {
     color: #28618d;
-    font-size: 25px;
+    font-size: 23px;
     font-weight: normal;
     margin-bottom: 15px;
 }
 
 p {
     margin-bottom: 15px;
-}
-
-.welcome-content {
-    padding-top: 40px;
-    padding-bottom: 35px;
 }
 
 .about-section {
@@ -117,7 +112,6 @@ p {
 }
 
 .about-text h2 {
-    font-size: 23px;
     margin-bottom: 20px;
 }
 
@@ -139,13 +133,7 @@ p {
     background-color: #174a70;
 }
 
-.gallery-section {
-    padding-top: 30px;
-    padding-bottom: 30px;
-}
-
 .gallery-section h2 {
-    font-size: 23px;
     margin-bottom: 12px;
 }
 
@@ -173,18 +161,9 @@ p {
     grid-template-columns: repeat(4, 1fr);
 }
 
-.contact-section {
-    padding-top: 30px;
-    padding-bottom: 35px;
-}
-
-.contact-section h2 {
-    font-size: 23px;
-}
-
 .contact-area {
     display: grid;
-    grid-template-columns: 330px 280px;
+    grid-template-columns: 1fr 1fr;
     gap: 45px;
     align-items: start;
 }
@@ -228,16 +207,13 @@ p {
     background-color: #174a70;
 }
 
-.contact-info {
-    padding-top: 0;
-}
-
 .contact-info p {
     margin-bottom: 15px;
     line-height: 1.8;
 }
 
 .footer {
+    margin-left: 300px;
     padding: 25px 55px 35px;
     font-size: 13px;
     color: #777;
@@ -250,21 +226,4 @@ p {
 .footer a {
     color: #28618d;
     text-decoration: none;
-}
-
-@media screen and (min-width: 1200px) and (max-width: 1440px) {
-
-    .sidebar {
-        width: 300px;
-    }
-
-    .main-content {
-        margin-left: 300px;
-        width: calc(100% - 300px);
-    }
-
-    .content {
-        padding-left: 55px;
-        padding-right: 55px;
-    }
 }
